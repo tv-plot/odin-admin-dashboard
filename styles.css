@@ -5,14 +5,21 @@
   font-style: normal;
 }
 
+body {
+    margin: 0;
+}
+
 .container {
     font-family: "Roboto Mono", monospace;
-    font-size: 14px;
+    font-size: 12px;
     line-height: 1.5;
+    height: 100vh;
     padding-left: 10%;
     padding-right: 10%;
     display: grid;
     grid-template-columns: 1fr 4fr;
+    grid-template-rows: auto 1fr;
+    overflow: hidden;
 }
 
 button {
@@ -110,6 +117,8 @@ button {
 
 .search-bar input {
     height: 2em;
+    border-radius: 10px;
+    padding-left: 10px;
 }
 
 .search-bar button {
@@ -140,7 +149,7 @@ button {
 }
 
 .menu button {
-    width: 100px;
+    width: clamp(80px, 30%, 100px);
     height: 40px;
     background-color: brown;
     color: white;
@@ -151,40 +160,49 @@ button {
 .main-content {
     margin-left: 30px;
     padding-top: 20px;
+    padding-bottom: 20px;
+    overflow: hidden;
+    min-height: 0;
     grid-column: 2;
     display: grid;
     grid-template-columns: 5fr 2fr;
 }
 
 .projects {
-    grid-row: 1 / span 3;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 0;
 }
 
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 20px;
+    min-height: 0;
+    grid-auto-rows: 1fr;
 }
 
 .card {
-    padding: 0 20px 10px 20px;
+    padding: 0 20px 0 20px;
     border: 1px solid black;
     border-left: 10px solid brown;
     border-radius: 10px;
-    height: 250px;
+    min-height: 0;
+    height: auto;
     display: grid;
-    grid-template-rows: 1fr 4fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
 }
 
 .card-content {
     color: rgb(108, 107, 107);
     margin-top: -10px;
+    overflow: hidden;
 }
 
 .card-menu {
     display: grid;
     grid-template-columns: 8fr repeat(3, 1fr);
-    gap: 15px;
+    gap: 20px;
 }
 
 .card-menu button {
@@ -192,7 +210,7 @@ button {
 }
 
 .card-menu button:hover {
-    cursor: pointer;;
+    cursor: pointer;
 }
 
 button.favorite {
@@ -209,12 +227,14 @@ button.share {
 
 .right-sidebar {
     display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 0;
     padding-left: 20px;
     padding-right: 20px;
 }
 
 .announcement-list {
-    padding: 25px 20px 25px 20px;
+    padding: 10px 20px 10px 20px;
     border: 1px solid black;
     border-radius: 10px;
 }
@@ -239,7 +259,7 @@ p.announcement-content {
 }
 
 .trending-list {
-    padding: 25px 20px 25px 20px;
+    padding: 10px 20px 10px 20px;
     border: 1px solid black;
     border-radius: 10px;
     display: grid;
