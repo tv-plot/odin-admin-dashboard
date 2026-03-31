@@ -1,0 +1,273 @@
+.roboto-mono-dashboard {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.container {
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    padding-left: 10%;
+    padding-right: 10%;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+button {
+    font-family: "Roboto Mono", monospace;
+}
+
+.sidebar {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    display: grid;
+    grid-template-rows: 60px repeat(10, 20px);
+    gap: 30px;
+    background-color: brown;
+}
+
+.sidebar * {
+    color: white;
+}
+
+.sidebar p {
+    display: inline;
+}
+
+.sidebar .title-row button {
+    margin-left: 30px;
+    border: none;
+    background: none;
+    display: grid;
+    grid-template-columns: 50px 150px;
+    align-items: center;
+    justify-items: left;
+    gap: 10px;
+}
+
+.sidebar-item button {
+    margin-left: 40px;
+    border: none;
+    background: none;
+    display: grid;
+    grid-template-columns: 30px 150px;
+    align-items: center;
+    justify-items: left;
+    gap: 20px;
+}
+
+.sidebar button:hover {
+    cursor: pointer;
+}
+
+
+.title-row button img {
+    width: 50px;
+    height: 50px;
+}
+
+.sidebar-item button img {
+    width: 30px;
+    height: 30px;
+}
+
+.sidebar button h3 {
+    margin: 0;
+}
+
+.header {
+    margin-left: 30px;
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 40px;
+}
+
+.profile-bar p, .greet p {
+    display: inline;
+}
+
+.profile-bar {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 3fr;
+    align-items: center;
+}
+
+.header button {
+    height: 30px;
+    width: 30px;
+    border: none;
+}
+
+.search-bar {
+    display: grid;
+    grid-template-columns: 1fr 14fr;
+    align-items: center;
+}
+
+.search-bar input {
+    height: 2em;
+}
+
+.search-bar button {
+    background: url(./icons/magnify.svg) no-repeat;
+}
+
+.profile-bar button {
+    background: url(./icons/bell-ring-outline.svg) no-repeat;
+}
+
+.greet {
+    display: grid;
+    grid-template-columns: 1fr 8fr;
+    column-gap: 15px;
+    align-items: center;
+}
+
+.greet-text span {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+.menu button {
+    width: 100px;
+    height: 40px;
+    background-color: brown;
+    color: white;
+    font-size: 1em;
+    border-radius: 20px;
+}
+
+.main-content {
+    margin-left: 30px;
+    padding-top: 20px;
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+}
+
+.projects {
+    grid-row: 1 / span 3;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 0 20px 10px 20px;
+    border: 1px solid black;
+    border-left: 10px solid brown;
+    border-radius: 10px;
+    height: 250px;
+    display: grid;
+    grid-template-rows: 1fr 4fr 1fr;
+}
+
+.card-content {
+    color: rgb(108, 107, 107);
+    margin-top: -10px;
+}
+
+.card-menu {
+    display: grid;
+    grid-template-columns: 8fr repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card-menu button {
+    border: none;
+}
+
+.card-menu button:hover {
+    cursor: pointer;;
+}
+
+button.favorite {
+    background: url(./icons/heart.svg) no-repeat;
+}
+
+button.comment {
+    background: url(./icons/comment-outline.svg) no-repeat;
+}
+
+button.share {
+    background: url(./icons/share-variant-outline.svg) no-repeat;
+}
+
+.right-sidebar {
+    display: grid;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.announcement-list {
+    padding: 25px 20px 25px 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.announcement-item {
+    border-bottom: 1px solid gray;
+}
+
+.announcement-item:last-child {
+    border-bottom: none;
+}
+
+p.announcement-content {
+    font-size: 0.85em;
+    margin-top: -10px;
+    color: rgb(108, 107, 107);
+}
+
+.trending {
+    grid-row: 2;
+
+}
+
+.trending-list {
+    padding: 25px 20px 25px 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: grid;
+    gap: 20px;
+}
+
+.trending-item {
+    display: grid;
+    grid-template-columns: 2fr 5fr;
+}
+
+p.trending-handle {
+    display: inline;
+}
+
+span.status {
+    color: rgb(108, 107, 107);
+}
+
+.small-avatar {
+    height: 50px;
+    width: 50px;
+}
+
+.large-avatar {
+    height: 65px;
+    width: 65px;
+}
+
+
+
